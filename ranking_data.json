@@ -1,7 +1,7 @@
 {
-    "last_checked": "2026年12月02日 20:12 JST",
+    "last_checked": "2026年12月03日 10:25 JST",
     "last_checked_source": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
-    "last_updated": "2026年12月02日 20:12 JST",
+    "last_updated": "2026年12月03日 10:25 JST",
     "source_pdf": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
     "individuals": [
         {
@@ -1054,14 +1054,6 @@
             "old_date": "2026/10/14",
             "new_sl": "3",
             "new_date": "2026/11/27"
-        },
-        {
-            "player_name": "Morita Tomohiro",
-            "member_number": "17679",
-            "old_sl": "3",
-            "old_date": "2026/10/06",
-            "new_sl": "4",
-            "new_date": "2026/11/25"
         }
     ],
     "ranking": [
