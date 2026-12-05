@@ -1,7 +1,7 @@
 {
-    "last_checked": "2026年12月04日 20:08 JST",
+    "last_checked": "2026年12月05日 10:13 JST",
     "last_checked_source": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
-    "last_updated": "2026年12月04日 20:08 JST",
+    "last_updated": "2026年12月05日 10:13 JST",
     "source_pdf": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
     "individuals": [
         {
@@ -1030,30 +1030,6 @@
             "old_date": "2026/11/18",
             "new_sl": "3",
             "new_date": "2026/12/02"
-        },
-        {
-            "player_name": "Hayashi Yasuyuki",
-            "member_number": "16771",
-            "old_sl": "8",
-            "old_date": "2026/10/30",
-            "new_sl": "7",
-            "new_date": "2026/11/27"
-        },
-        {
-            "player_name": "Iyono Koharu",
-            "member_number": "15429",
-            "old_sl": "6",
-            "old_date": "2026/11/25",
-            "new_sl": "5",
-            "new_date": "2026/11/27"
-        },
-        {
-            "player_name": "Shimazaki Kotomi",
-            "member_number": "17406",
-            "old_sl": "4",
-            "old_date": "2026/10/14",
-            "new_sl": "3",
-            "new_date": "2026/11/27"
         }
     ],
     "ranking": [
