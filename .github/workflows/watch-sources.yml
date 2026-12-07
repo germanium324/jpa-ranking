@@ -34,6 +34,14 @@ jobs:
         id: check
         run: python watch_sources.py
 
+      # dispatchより先に状態をコミットする（Update側のpush競合を防ぐ）
+      - name: Commit watcher state
+        if: steps.check.outputs.changed == 'true'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'Chore: Update watcher state'
+          file_pattern: '.watch/state.json'
+
       - name: Trigger ranking update
         if: steps.check.outputs.changed == 'true'
         env:
@@ -44,14 +52,13 @@ jobs:
           if [ "$running" -gt 0 ] || [ "$queued" -gt 0 ]; then
             echo "Update JPA Ranking already running/queued; skip dispatch"
           else
-            gh workflow run schedule.yml --ref main
-            echo "Dispatched Update JPA Ranking"
+            for i in 1 2 3; do
+              if gh workflow run schedule.yml --ref main; then
+                echo "Dispatched Update JPA Ranking"
+                break
+              fi
+              echo "dispatch failed (attempt $i); retrying in 10s"
+              sleep 10
+              if [ "$i" = "3" ]; then exit 1; fi
+            done
           fi
-
-      # dispatch後に状態をコミットする（dispatch失敗時は次回再検知させる）
-      - name: Commit watcher state
-        if: steps.check.outputs.changed == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'Chore: Update watcher state'
-          file_pattern: '.watch/state.json'
