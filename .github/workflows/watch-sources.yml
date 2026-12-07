@@ -1,0 +1,57 @@
+name: Watch JPA Sources
+
+on:
+  schedule:
+    # 毎時チェック（UTC）。水曜 12:00〜23:00 JST は15分間隔で密に見る
+    - cron: '0 * * * *'
+    - cron: '*/15 3-14 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: watch-jpa-sources
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Check sources for changes
+        id: check
+        run: python watch_sources.py
+
+      - name: Trigger ranking update
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          running=$(gh run list --workflow schedule.yml --status in_progress --json databaseId --jq 'length')
+          queued=$(gh run list --workflow schedule.yml --status queued --json databaseId --jq 'length')
+          if [ "$running" -gt 0 ] || [ "$queued" -gt 0 ]; then
+            echo "Update JPA Ranking already running/queued; skip dispatch"
+          else
+            gh workflow run schedule.yml --ref main
+            echo "Dispatched Update JPA Ranking"
+          fi
+
+      # dispatch後に状態をコミットする（dispatch失敗時は次回再検知させる）
+      - name: Commit watcher state
+        if: steps.check.outputs.changed == 'true'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'Chore: Update watcher state'
+          file_pattern: '.watch/state.json'
