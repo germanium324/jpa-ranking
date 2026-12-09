@@ -1,20 +1,20 @@
 {
   "pdfs": {
     "P": {
-      "url": "http://www.poolplayers.jp/standings/028/P028120226.pdf",
-      "sha256": "aa14c7587c18f92e8d8e171d05adfd83ded3abd0c272253042fa9e73feb54b06"
+      "url": "http://www.poolplayers.jp/standings/028/P028120926.pdf",
+      "sha256": "a4a8bc42ad14fe7f54424704b44d630894f317ad9a1bdce140551faa9b404a79"
     },
     "R": {
-      "url": "http://www.poolplayers.jp/standings/028/R028120226.pdf",
-      "sha256": "731408f3ad985517ce3f2164faa6b7fc719e586291a8bb7b85171d1d5c868b9d"
+      "url": "http://www.poolplayers.jp/standings/028/R028120926.pdf",
+      "sha256": "ab1bda9c8bfa6a3a56605d2ef789bc531e6daeae4c1b188bb4a7c7a54544955e"
     },
     "S": {
-      "url": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
-      "sha256": "e2c37894c171cc78990a0ed4c0b9b0c3f3ef7817ee8ac0a4978aaee7b96f55aa"
+      "url": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
+      "sha256": "8b557a28216c97616d7e82de88a3778bd368ae8375b7c8bb7376743f1880b43c"
     }
   },
   "sl": {
-    "rows": 65,
-    "sha256": "efdada57ddee5927d77f5c5fdebfa2c00cf49920cbda15f43c1299de54310511"
+    "rows": 76,
+    "sha256": "1dc6378b01d925d9459fe4b54833997a6e9582f4f8f11f8e37a50ba3f5e30057"
   }
 }
