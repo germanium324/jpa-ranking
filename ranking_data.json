@@ -1,8 +1,8 @@
 {
-    "last_checked": "2026年12月09日 13:45 JST",
-    "last_checked_source": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
-    "last_updated": "2026年12月09日 13:45 JST",
-    "source_pdf": "http://www.poolplayers.jp/standings/028/S028120226.pdf",
+    "last_checked": "2026年12月09日 14:14 JST",
+    "last_checked_source": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
+    "last_updated": "2026年12月09日 14:14 JST",
+    "source_pdf": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
     "individuals": [
         {
             "team_name": "Hineri Yoseisan",
@@ -10,9 +10,9 @@
             "player_number": "15980",
             "gender": "男",
             "sl": 7,
-            "wins": "7/9",
-            "avg_points": 12.22,
-            "points_rate": "61.1%"
+            "wins": "7/10",
+            "avg_points": 11.5,
+            "points_rate": "57.5%"
         },
         {
             "team_name": "ZenAtsu Shooters",
@@ -30,9 +30,9 @@
             "player_number": "16994",
             "gender": "男",
             "sl": 6,
-            "wins": "2/4",
-            "avg_points": 9.0,
-            "points_rate": "45.0%"
+            "wins": "2/5",
+            "avg_points": 8.8,
+            "points_rate": "44.0%"
         },
         {
             "team_name": "Hineri Yoseisan",
@@ -40,9 +40,9 @@
             "player_number": "15426",
             "gender": "男",
             "sl": 7,
-            "wins": "2/7",
-            "avg_points": 7.86,
-            "points_rate": "39.3%"
+            "wins": "3/8",
+            "avg_points": 8.75,
+            "points_rate": "43.8%"
         },
         {
             "team_name": "ZenAtsu Shooters",
@@ -80,9 +80,9 @@
             "player_number": "16231",
             "gender": "男",
             "sl": 8,
-            "wins": "6/10",
-            "avg_points": 11.7,
-            "points_rate": "58.5%"
+            "wins": "6/11",
+            "avg_points": 10.91,
+            "points_rate": "54.5%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -90,9 +90,9 @@
             "player_number": "15427",
             "gender": "女",
             "sl": 4,
-            "wins": "4/8",
-            "avg_points": 8.88,
-            "points_rate": "44.4%"
+            "wins": "4/9",
+            "avg_points": 8.33,
+            "points_rate": "41.7%"
         },
         {
             "team_name": "Hineri Yoseisan",
@@ -106,13 +106,13 @@
         },
         {
             "team_name": "ZenAtsu Shooters",
-            "player_name": "Kosei Yagi",
-            "player_number": "16982",
+            "player_name": "Yuki Iwasaki",
+            "player_number": "17407",
             "gender": "男",
             "sl": 2,
-            "wins": "1/3",
-            "avg_points": 8.33,
-            "points_rate": "41.7%"
+            "wins": "0/4",
+            "avg_points": 3.25,
+            "points_rate": "16.3%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -130,19 +130,19 @@
             "player_number": "16760",
             "gender": "女",
             "sl": 4,
-            "wins": "6/9",
-            "avg_points": 12.11,
-            "points_rate": "60.6%"
+            "wins": "6/10",
+            "avg_points": 11.7,
+            "points_rate": "58.5%"
         },
         {
             "team_name": "ZenAtsu Shooters",
-            "player_name": "Yuki Iwasaki",
-            "player_number": "17407",
+            "player_name": "Masato Nakano",
+            "player_number": "17409",
             "gender": "男",
             "sl": 2,
-            "wins": "0/3",
-            "avg_points": 2.67,
-            "points_rate": "13.3%"
+            "wins": "2/11",
+            "avg_points": 7.09,
+            "points_rate": "35.5%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -150,9 +150,9 @@
             "player_number": "17401",
             "gender": "男",
             "sl": 4,
-            "wins": "6/7",
-            "avg_points": 13.86,
-            "points_rate": "69.3%"
+            "wins": "7/8",
+            "avg_points": 14.13,
+            "points_rate": "70.6%"
         },
         {
             "team_name": "Hineri Yoseisan",
@@ -166,13 +166,13 @@
         },
         {
             "team_name": "ZenAtsu Shooters",
-            "player_name": "Masato Nakano",
-            "player_number": "17409",
+            "player_name": "Manamu Kawakami",
+            "player_number": "17678",
             "gender": "男",
-            "sl": 2,
-            "wins": "2/10",
-            "avg_points": 7.0,
-            "points_rate": "35.0%"
+            "sl": 3,
+            "wins": "8/12",
+            "avg_points": 11.75,
+            "points_rate": "58.8%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -180,9 +180,9 @@
             "player_number": "17197",
             "gender": "男",
             "sl": 3,
-            "wins": "4/9",
-            "avg_points": 9.22,
-            "points_rate": "46.1%"
+            "wins": "5/10",
+            "avg_points": 9.6,
+            "points_rate": "48.0%"
         },
         {
             "team_name": "Hineri Yoseisan",
@@ -190,19 +190,19 @@
             "player_number": "16766",
             "gender": "男",
             "sl": 3,
-            "wins": "5/7",
-            "avg_points": 12.29,
-            "points_rate": "61.4%"
+            "wins": "6/8",
+            "avg_points": 12.63,
+            "points_rate": "63.1%"
         },
         {
             "team_name": "ZenAtsu Shooters",
-            "player_name": "Manamu Kawakami",
-            "player_number": "17678",
-            "gender": "男",
-            "sl": 3,
-            "wins": "8/11",
-            "avg_points": 12.18,
-            "points_rate": "60.9%"
+            "player_name": "Azusa Ito",
+            "player_number": "15976",
+            "gender": "女",
+            "sl": 2,
+            "wins": "4/4",
+            "avg_points": 15.0,
+            "points_rate": "75.0%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -220,19 +220,9 @@
             "player_number": "17410",
             "gender": "女",
             "sl": 2,
-            "wins": "2/7",
-            "avg_points": 5.86,
-            "points_rate": "29.3%"
-        },
-        {
-            "team_name": "ZenAtsu Shooters",
-            "player_name": "Azusa Ito",
-            "player_number": "15976",
-            "gender": "女",
-            "sl": 2,
-            "wins": "3/3",
-            "avg_points": 15.0,
-            "points_rate": "75.0%"
+            "wins": "2/8",
+            "avg_points": 6.13,
+            "points_rate": "30.6%"
         },
         {
             "team_name": "Asian Pool Generation",
@@ -240,9 +230,9 @@
             "player_number": "16770",
             "gender": "男",
             "sl": 3,
-            "wins": "9/11",
-            "avg_points": 13.73,
-            "points_rate": "68.6%"
+            "wins": "10/12",
+            "avg_points": 13.75,
+            "points_rate": "68.8%"
         },
         {
             "team_name": "Wagamama Finally",
@@ -250,9 +240,9 @@
             "player_number": "15430",
             "gender": "女",
             "sl": 6,
-            "wins": "1/4",
-            "avg_points": 8.75,
-            "points_rate": "43.8%"
+            "wins": "1/5",
+            "avg_points": 7.6,
+            "points_rate": "38.0%"
         },
         {
             "team_name": "Tamanchu RYU",
@@ -260,9 +250,9 @@
             "player_number": "15972",
             "gender": "男",
             "sl": 6,
-            "wins": "3/8",
-            "avg_points": 9.25,
-            "points_rate": "46.3%"
+            "wins": "4/9",
+            "avg_points": 9.67,
+            "points_rate": "48.3%"
         },
         {
             "team_name": "Yabanchu",
@@ -270,9 +260,9 @@
             "player_number": "16756",
             "gender": "男",
             "sl": 3,
-            "wins": "1/5",
-            "avg_points": 6.0,
-            "points_rate": "30.0%"
+            "wins": "2/6",
+            "avg_points": 7.33,
+            "points_rate": "36.7%"
         },
         {
             "team_name": "Wagamama Finally",
@@ -280,9 +270,9 @@
             "player_number": "13670",
             "gender": "男",
             "sl": 8,
-            "wins": "3/7",
-            "avg_points": 10.29,
-            "points_rate": "51.4%"
+            "wins": "4/8",
+            "avg_points": 10.75,
+            "points_rate": "53.8%"
         },
         {
             "team_name": "Tamanchu RYU",
@@ -290,9 +280,9 @@
             "player_number": "16996",
             "gender": "男",
             "sl": 5,
-            "wins": "2/6",
-            "avg_points": 10.0,
-            "points_rate": "50.0%"
+            "wins": "3/7",
+            "avg_points": 10.29,
+            "points_rate": "51.4%"
         },
         {
             "team_name": "Yabanchu",
@@ -340,9 +330,9 @@
             "player_number": "17399",
             "gender": "男",
             "sl": 4,
-            "wins": "7/12",
-            "avg_points": 11.33,
-            "points_rate": "56.7%"
+            "wins": "8/13",
+            "avg_points": 11.54,
+            "points_rate": "57.7%"
         },
         {
             "team_name": "Tamanchu RYU",
@@ -350,9 +340,9 @@
             "player_number": "16228",
             "gender": "女",
             "sl": 2,
-            "wins": "2/5",
-            "avg_points": 10.0,
-            "points_rate": "50.0%"
+            "wins": "3/6",
+            "avg_points": 10.33,
+            "points_rate": "51.7%"
         },
         {
             "team_name": "Yabanchu",
@@ -360,9 +350,9 @@
             "player_number": "17672",
             "gender": "男",
             "sl": 2,
-            "wins": "3/8",
-            "avg_points": 9.0,
-            "points_rate": "45.0%"
+            "wins": "4/9",
+            "avg_points": 9.44,
+            "points_rate": "47.2%"
         },
         {
             "team_name": "Wagamama Finally",
@@ -370,9 +360,9 @@
             "player_number": "17478",
             "gender": "男",
             "sl": 2,
-            "wins": "3/5",
-            "avg_points": 11.0,
-            "points_rate": "55.0%"
+            "wins": "4/6",
+            "avg_points": 11.33,
+            "points_rate": "56.7%"
         },
         {
             "team_name": "Tamanchu RYU",
@@ -390,9 +380,9 @@
             "player_number": "16237",
             "gender": "男",
             "sl": 6,
-            "wins": "2/7",
-            "avg_points": 7.43,
-            "points_rate": "37.1%"
+            "wins": "2/8",
+            "avg_points": 7.25,
+            "points_rate": "36.3%"
         },
         {
             "team_name": "Wagamama Finally",
@@ -410,9 +400,9 @@
             "player_number": "13691",
             "gender": "男",
             "sl": 7,
-            "wins": "5/9",
-            "avg_points": 9.67,
-            "points_rate": "48.3%"
+            "wins": "5/10",
+            "avg_points": 9.1,
+            "points_rate": "45.5%"
         },
         {
             "team_name": "Yabanchu",
@@ -420,9 +410,9 @@
             "player_number": "17004",
             "gender": "男",
             "sl": 4,
-            "wins": "3/8",
-            "avg_points": 10.0,
-            "points_rate": "50.0%"
+            "wins": "4/9",
+            "avg_points": 10.22,
+            "points_rate": "51.1%"
         },
         {
             "team_name": "Wagamama Finally",
@@ -430,9 +420,9 @@
             "player_number": "17400",
             "gender": "女",
             "sl": 2,
-            "wins": "3/7",
-            "avg_points": 8.86,
-            "points_rate": "44.3%"
+            "wins": "4/8",
+            "avg_points": 9.5,
+            "points_rate": "47.5%"
         },
         {
             "team_name": "Tamanchu RYU",
@@ -470,9 +460,9 @@
             "player_number": "17405",
             "gender": "男",
             "sl": 3,
-            "wins": "5/9",
-            "avg_points": 10.67,
-            "points_rate": "53.3%"
+            "wins": "5/10",
+            "avg_points": 10.0,
+            "points_rate": "50.0%"
         },
         {
             "team_name": "Yabanchu",
@@ -480,9 +470,9 @@
             "player_number": "17608",
             "gender": "女",
             "sl": 1,
-            "wins": "3/7",
-            "avg_points": 10.29,
-            "points_rate": "51.4%"
+            "wins": "4/8",
+            "avg_points": 10.5,
+            "points_rate": "52.5%"
         },
         {
             "team_name": "Go Go Chance!",
@@ -490,9 +480,9 @@
             "player_number": "13671",
             "gender": "男",
             "sl": 6,
-            "wins": "3/8",
-            "avg_points": 9.13,
-            "points_rate": "45.6%"
+            "wins": "3/9",
+            "avg_points": 8.78,
+            "points_rate": "43.9%"
         },
         {
             "team_name": "Shou Time Gen2",
@@ -510,9 +500,9 @@
             "player_number": "12569",
             "gender": "男",
             "sl": 6,
-            "wins": "6/7",
-            "avg_points": 12.86,
-            "points_rate": "64.3%"
+            "wins": "7/8",
+            "avg_points": 13.0,
+            "points_rate": "65.0%"
         },
         {
             "team_name": "Go Go Chance!",
@@ -520,9 +510,9 @@
             "player_number": "16772",
             "gender": "男",
             "sl": 3,
-            "wins": "5/9",
-            "avg_points": 10.33,
-            "points_rate": "51.7%"
+            "wins": "5/10",
+            "avg_points": 10.0,
+            "points_rate": "50.0%"
         },
         {
             "team_name": "Shou Time Gen2",
@@ -530,9 +520,9 @@
             "player_number": "13673",
             "gender": "男",
             "sl": 9,
-            "wins": "2/4",
-            "avg_points": 10.0,
-            "points_rate": "50.0%"
+            "wins": "3/5",
+            "avg_points": 11.0,
+            "points_rate": "55.0%"
         },
         {
             "team_name": "Sasanoha Campus",
@@ -540,9 +530,9 @@
             "player_number": "12573",
             "gender": "男",
             "sl": 3,
-            "wins": "2/8",
-            "avg_points": 7.75,
-            "points_rate": "38.8%"
+            "wins": "2/9",
+            "avg_points": 7.78,
+            "points_rate": "38.9%"
         },
         {
             "team_name": "Go Go Chance!",
@@ -550,19 +540,19 @@
             "player_number": "17201",
             "gender": "男",
             "sl": 3,
-            "wins": "5/7",
-            "avg_points": 11.29,
-            "points_rate": "56.4%"
+            "wins": "6/8",
+            "avg_points": 12.0,
+            "points_rate": "60.0%"
         },
         {
             "team_name": "Shou Time Gen2",
             "player_name": "Ryoga Miyake",
             "player_number": "16989",
             "gender": "男",
-            "sl": 4,
-            "wins": "3/10",
-            "avg_points": 8.2,
-            "points_rate": "41.0%"
+            "sl": 5,
+            "wins": "4/11",
+            "avg_points": 8.55,
+            "points_rate": "42.7%"
         },
         {
             "team_name": "Sasanoha Campus",
@@ -570,9 +560,9 @@
             "player_number": "12574",
             "gender": "女",
             "sl": 4,
-            "wins": "1/7",
-            "avg_points": 6.29,
-            "points_rate": "31.4%"
+            "wins": "1/8",
+            "avg_points": 6.5,
+            "points_rate": "32.5%"
         },
         {
             "team_name": "Go Go Chance!",
@@ -580,9 +570,9 @@
             "player_number": "17471",
             "gender": "男",
             "sl": 2,
-            "wins": "0/6",
-            "avg_points": 5.17,
-            "points_rate": "25.8%"
+            "wins": "0/7",
+            "avg_points": 5.29,
+            "points_rate": "26.4%"
         },
         {
             "team_name": "Shou Time Gen2",
@@ -590,19 +580,19 @@
             "player_number": "15779",
             "gender": "男",
             "sl": 3,
-            "wins": "2/8",
-            "avg_points": 7.63,
-            "points_rate": "38.1%"
+            "wins": "2/9",
+            "avg_points": 7.33,
+            "points_rate": "36.7%"
         },
         {
             "team_name": "Sasanoha Campus",
             "player_name": "Ryuta Okonogi",
             "player_number": "12874",
             "gender": "男",
-            "sl": 8,
-            "wins": "5/10",
-            "avg_points": 9.5,
-            "points_rate": "47.5%"
+            "sl": 7,
+            "wins": "5/11",
+            "avg_points": 9.18,
+            "points_rate": "45.9%"
         },
         {
             "team_name": "Go Go Chance!",
@@ -610,9 +600,9 @@
             "player_number": "17472",
             "gender": "男",
             "sl": 2,
-            "wins": "2/6",
-            "avg_points": 7.0,
-            "points_rate": "35.0%"
+            "wins": "2/7",
+            "avg_points": 6.86,
+            "points_rate": "34.3%"
         },
         {
             "team_name": "Shou Time Gen2",
@@ -680,9 +670,9 @@
             "player_number": "17406",
             "gender": "女",
             "sl": 3,
-            "wins": "3/7",
-            "avg_points": 8.14,
-            "points_rate": "40.7%"
+            "wins": "3/8",
+            "avg_points": 7.75,
+            "points_rate": "38.8%"
         },
         {
             "team_name": "Sasanoha Campus",
@@ -710,9 +700,9 @@
             "player_number": "17673",
             "gender": "男",
             "sl": 2,
-            "wins": "1/8",
-            "avg_points": 5.38,
-            "points_rate": "26.9%"
+            "wins": "2/9",
+            "avg_points": 6.11,
+            "points_rate": "30.6%"
         },
         {
             "team_name": "Sasanoha Campus",
@@ -720,9 +710,9 @@
             "player_number": "17667",
             "gender": "男",
             "sl": 2,
-            "wins": "1/6",
-            "avg_points": 4.83,
-            "points_rate": "24.2%"
+            "wins": "1/7",
+            "avg_points": 5.14,
+            "points_rate": "25.7%"
         },
         {
             "team_name": "Dekatsuyo",
@@ -730,9 +720,9 @@
             "player_number": "16230",
             "gender": "女",
             "sl": 4,
-            "wins": "4/6",
-            "avg_points": 11.83,
-            "points_rate": "59.2%"
+            "wins": "4/7",
+            "avg_points": 11.14,
+            "points_rate": "55.7%"
         },
         {
             "team_name": "Tamanchu CUE",
@@ -750,9 +740,9 @@
             "player_number": "13679",
             "gender": "男",
             "sl": 8,
-            "wins": "5/7",
-            "avg_points": 11.57,
-            "points_rate": "57.9%"
+            "wins": "6/8",
+            "avg_points": 12.13,
+            "points_rate": "60.6%"
         },
         {
             "team_name": "Dekatsuyo",
@@ -790,9 +780,9 @@
             "player_number": "15429",
             "gender": "女",
             "sl": 5,
-            "wins": "5/8",
-            "avg_points": 11.5,
-            "points_rate": "57.5%"
+            "wins": "5/9",
+            "avg_points": 10.67,
+            "points_rate": "53.3%"
         },
         {
             "team_name": "Tamanchu CUE",
@@ -800,9 +790,9 @@
             "player_number": "17403",
             "gender": "男",
             "sl": 7,
-            "wins": "5/6",
-            "avg_points": 12.5,
-            "points_rate": "62.5%"
+            "wins": "6/7",
+            "avg_points": 12.57,
+            "points_rate": "62.9%"
         },
         {
             "team_name": "Jounetsutai! Riku",
@@ -810,19 +800,19 @@
             "player_number": "15431",
             "gender": "女",
             "sl": 6,
-            "wins": "4/7",
-            "avg_points": 9.71,
-            "points_rate": "48.6%"
+            "wins": "4/8",
+            "avg_points": 9.5,
+            "points_rate": "47.5%"
         },
         {
             "team_name": "Dekatsuyo",
             "player_name": "Koyu Kurokawa",
             "player_number": "16236",
             "gender": "男",
-            "sl": 5,
-            "wins": "5/8",
-            "avg_points": 12.5,
-            "points_rate": "62.5%"
+            "sl": 6,
+            "wins": "6/9",
+            "avg_points": 12.44,
+            "points_rate": "62.2%"
         },
         {
             "team_name": "Tamanchu CUE",
@@ -830,9 +820,9 @@
             "player_number": "16232",
             "gender": "男",
             "sl": 6,
-            "wins": "4/8",
-            "avg_points": 10.13,
-            "points_rate": "50.6%"
+            "wins": "5/9",
+            "avg_points": 10.89,
+            "points_rate": "54.4%"
         },
         {
             "team_name": "Jounetsutai! Riku",
@@ -869,10 +859,10 @@
             "player_name": "Shuiri Ko",
             "player_number": "16988",
             "gender": "男",
-            "sl": 4,
-            "wins": "7/10",
-            "avg_points": 11.5,
-            "points_rate": "57.5%"
+            "sl": 5,
+            "wins": "8/11",
+            "avg_points": 11.91,
+            "points_rate": "59.5%"
         },
         {
             "team_name": "Dekatsuyo",
@@ -890,9 +880,9 @@
             "player_number": "17679",
             "gender": "男",
             "sl": 4,
-            "wins": "8/9",
-            "avg_points": 14.56,
-            "points_rate": "72.8%"
+            "wins": "9/10",
+            "avg_points": 14.6,
+            "points_rate": "73.0%"
         },
         {
             "team_name": "Jounetsutai! Riku",
@@ -900,9 +890,9 @@
             "player_number": "17200",
             "gender": "男",
             "sl": 3,
-            "wins": "5/7",
-            "avg_points": 11.0,
-            "points_rate": "55.0%"
+            "wins": "5/8",
+            "avg_points": 10.63,
+            "points_rate": "53.1%"
         },
         {
             "team_name": "Dekatsuyo",
@@ -910,9 +900,9 @@
             "player_number": "17668",
             "gender": "男",
             "sl": 3,
-            "wins": "6/11",
-            "avg_points": 9.82,
-            "points_rate": "49.1%"
+            "wins": "6/12",
+            "avg_points": 9.5,
+            "points_rate": "47.5%"
         },
         {
             "team_name": "Tamanchu CUE",
@@ -920,9 +910,9 @@
             "player_number": "17680",
             "gender": "男",
             "sl": 2,
-            "wins": "5/9",
-            "avg_points": 9.89,
-            "points_rate": "49.4%"
+            "wins": "6/10",
+            "avg_points": 10.1,
+            "points_rate": "50.5%"
         },
         {
             "team_name": "Jounetsutai! Riku",
@@ -930,9 +920,9 @@
             "player_number": "17312",
             "gender": "女",
             "sl": 2,
-            "wins": "4/9",
-            "avg_points": 8.89,
-            "points_rate": "44.4%"
+            "wins": "4/10",
+            "avg_points": 8.7,
+            "points_rate": "43.5%"
         },
         {
             "team_name": "Dekatsuyo",
@@ -940,9 +930,9 @@
             "player_number": "17669",
             "gender": "男",
             "sl": 2,
-            "wins": "2/5",
-            "avg_points": 9.2,
-            "points_rate": "46.0%"
+            "wins": "3/6",
+            "avg_points": 10.33,
+            "points_rate": "51.7%"
         },
         {
             "team_name": "Tamanchu CUE",
@@ -950,9 +940,9 @@
             "player_number": "17530",
             "gender": "女",
             "sl": 2,
-            "wins": "7/9",
-            "avg_points": 14.44,
-            "points_rate": "72.2%"
+            "wins": "7/10",
+            "avg_points": 13.5,
+            "points_rate": "67.5%"
         },
         {
             "team_name": "Jounetsutai! Riku",
@@ -965,7 +955,7 @@
             "points_rate": "59.3%"
         }
     ],
-    "individuals_pdf": "http://www.poolplayers.jp/standings/028/P028120226.pdf",
+    "individuals_pdf": "http://www.poolplayers.jp/standings/028/P028120926.pdf",
     "sl_changes": [
         {
             "player_name": "Ko Shuiri",
@@ -1044,62 +1034,62 @@
         {
             "team_name": "Tamanchu CUE",
             "team_id": "11",
-            "points": 679
+            "points": 741
         },
         {
             "team_name": "Asian Pool Generation",
             "team_id": "3",
-            "points": 656
-        },
-        {
-            "team_name": "Wagamama Finally",
-            "team_id": "4",
-            "points": 651
+            "points": 711
         },
         {
             "team_name": "Jounetsutai! Riku",
             "team_id": "12",
-            "points": 639
+            "points": 694
+        },
+        {
+            "team_name": "Wagamama Finally",
+            "team_id": "4",
+            "points": 692
         },
         {
             "team_name": "Dekatsuyo",
             "team_id": "10",
-            "points": 634
+            "points": 679
         },
         {
             "team_name": "Tamanchu RYU",
             "team_id": "5",
-            "points": 632
+            "points": 677
         },
         {
             "team_name": "Hineri Yoseisan",
             "team_id": "1",
-            "points": 622
+            "points": 673
         },
         {
             "team_name": "ZenAtsu Shooters",
             "team_id": "2",
-            "points": 594
+            "points": 632
         },
         {
             "team_name": "Go Go Chance!",
             "team_id": "7",
-            "points": 563
+            "points": 605
         },
         {
             "team_name": "Yabanchu",
             "team_id": "6",
-            "points": 536
+            "points": 593
         },
         {
             "team_name": "Sasanoha Campus",
             "team_id": "9",
-            "points": 491
+            "points": 534
         },
         {
             "team_name": "Shou Time Gen2",
             "team_id": "8",
-            "points": 433
+            "points": 482
         }
     ],
     "roster": [
@@ -1148,12 +1138,6 @@
                     "player_number": "16769",
                     "gender": "-",
                     "sl": 3
-                },
-                {
-                    "player_name": "Oku, Yuki",
-                    "player_number": "16770",
-                    "gender": "-",
-                    "sl": 3
                 }
             ]
         },
@@ -1183,7 +1167,7 @@
                     "player_name": "Kurokawa, Koyu",
                     "player_number": "16236",
                     "gender": "-",
-                    "sl": 5
+                    "sl": 6
                 },
                 {
                     "player_name": "Ichihara, Kono",
@@ -1351,7 +1335,7 @@
                     "player_name": "Ko, Shuiri",
                     "player_number": "16988",
                     "gender": "-",
-                    "sl": 4
+                    "sl": 5
                 },
                 {
                     "player_name": "Masuda, Kanato",
@@ -1399,7 +1383,7 @@
                     "player_name": "Okonogi, Ryuta",
                     "player_number": "12874",
                     "gender": "-",
-                    "sl": 8
+                    "sl": 7
                 },
                 {
                     "player_name": "Sekiguchi, Takumi",
@@ -1447,7 +1431,7 @@
                     "player_name": "Miyake, Ryoga",
                     "player_number": "16989",
                     "gender": "-",
-                    "sl": 4
+                    "sl": 5
                 },
                 {
                     "player_name": "Suzuki, Iori",
@@ -1720,12 +1704,6 @@
                     "sl": 8
                 },
                 {
-                    "player_name": "Yagi, Kosei",
-                    "player_number": "16982",
-                    "gender": "-",
-                    "sl": 2
-                },
-                {
                     "player_name": "Iwasaki, Yuki",
                     "player_number": "17407",
                     "gender": "-",
@@ -1748,11 +1726,17 @@
                     "player_number": "15976",
                     "gender": "-",
                     "sl": 2
+                },
+                {
+                    "player_name": "Oku, Yuki",
+                    "player_number": "16770",
+                    "gender": "-",
+                    "sl": 3
                 }
             ]
         }
     ],
-    "roster_pdf": "http://www.poolplayers.jp/standings/028/R028120226.pdf",
+    "roster_pdf": "http://www.poolplayers.jp/standings/028/R028120926.pdf",
     "schedule": [
         {
             "team_id": "1",
