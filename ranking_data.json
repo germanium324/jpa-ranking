@@ -1,7 +1,7 @@
 {
-    "last_checked": "2026年12月09日 14:26 JST",
+    "last_checked": "2026年12月09日 14:31 JST",
     "last_checked_source": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
-    "last_updated": "2026年12月09日 14:26 JST",
+    "last_updated": "2026年12月09日 14:31 JST",
     "source_pdf": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
     "individuals": [
         {
@@ -966,6 +966,30 @@
             "new_date": "2026/12/09"
         },
         {
+            "player_name": "Kurokawa Koyu",
+            "member_number": "16236",
+            "old_sl": "5",
+            "old_date": "2026/02/18",
+            "new_sl": "6",
+            "new_date": "2026/12/09"
+        },
+        {
+            "player_name": "Miyake Ryoga",
+            "member_number": "16989",
+            "old_sl": "4",
+            "old_date": "2026/04/01",
+            "new_sl": "5",
+            "new_date": "2026/12/09"
+        },
+        {
+            "player_name": "Okonogi Ryuta",
+            "member_number": "12874",
+            "old_sl": "8",
+            "old_date": "2026/12/02",
+            "new_sl": "7",
+            "new_date": "2026/12/09"
+        },
+        {
             "player_name": "Fukushima So",
             "member_number": "16983",
             "old_sl": "3",
@@ -979,14 +1003,6 @@
             "old_sl": "3",
             "old_date": "2026/11/11",
             "new_sl": "4",
-            "new_date": "2026/12/02"
-        },
-        {
-            "player_name": "Okonogi Ryuta",
-            "member_number": "12874",
-            "old_sl": "7",
-            "old_date": "2025/04/09",
-            "new_sl": "8",
             "new_date": "2026/12/02"
         },
         {
