@@ -1,16 +1,16 @@
 {
   "pdfs": {
     "P": {
-      "url": "http://www.poolplayers.jp/standings/028/P028120926.pdf",
-      "sha256": "a4a8bc42ad14fe7f54424704b44d630894f317ad9a1bdce140551faa9b404a79"
+      "url": "http://www.poolplayers.jp/standings/028/P028121126.pdf",
+      "sha256": "753323c4fc5070db266f6059a7fb5646fbc5cd44cfca6db101ca62082a7d30fa"
     },
     "R": {
-      "url": "http://www.poolplayers.jp/standings/028/R028120926.pdf",
-      "sha256": "ab1bda9c8bfa6a3a56605d2ef789bc531e6daeae4c1b188bb4a7c7a54544955e"
+      "url": "http://www.poolplayers.jp/standings/028/R028121126.pdf",
+      "sha256": "57cc7f1b948bfa3d3a9dc2a130ec1fd4ea4e603a8ecf3589914d68b4b5bdffca"
     },
     "S": {
-      "url": "http://www.poolplayers.jp/standings/028/S028120926.pdf",
-      "sha256": "8b557a28216c97616d7e82de88a3778bd368ae8375b7c8bb7376743f1880b43c"
+      "url": "http://www.poolplayers.jp/standings/028/S028121126.pdf",
+      "sha256": "e81ffbc8f6ccad85460332871ec35f0d928269c93183fc0272cc3cc6b4a68f62"
     }
   },
   "sl": {
