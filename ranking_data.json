@@ -1,7 +1,7 @@
 {
-    "last_checked": "2026年12月16日 20:08 JST",
+    "last_checked": "2026年12月17日 00:04 JST",
     "last_checked_source": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
-    "last_updated": "2026年12月16日 20:08 JST",
+    "last_updated": "2026年12月17日 00:04 JST",
     "source_pdf": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
     "individuals": [
         {
@@ -980,38 +980,6 @@
             "old_date": "2026/06/12",
             "new_sl": "5",
             "new_date": "2026/12/11"
-        },
-        {
-            "player_name": "Ko Shuiri",
-            "member_number": "16988",
-            "old_sl": "4",
-            "old_date": "2026/02/11",
-            "new_sl": "5",
-            "new_date": "2026/12/09"
-        },
-        {
-            "player_name": "Kurokawa Koyu",
-            "member_number": "16236",
-            "old_sl": "5",
-            "old_date": "2026/02/18",
-            "new_sl": "6",
-            "new_date": "2026/12/09"
-        },
-        {
-            "player_name": "Miyake Ryoga",
-            "member_number": "16989",
-            "old_sl": "4",
-            "old_date": "2026/04/01",
-            "new_sl": "5",
-            "new_date": "2026/12/09"
-        },
-        {
-            "player_name": "Okonogi Ryuta",
-            "member_number": "12874",
-            "old_sl": "8",
-            "old_date": "2026/12/02",
-            "new_sl": "7",
-            "new_date": "2026/12/09"
         }
     ],
     "ranking": [
