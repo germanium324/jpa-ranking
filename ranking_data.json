@@ -1,8 +1,8 @@
 {
-    "last_checked": "2026年12月16日 16:24 JST",
-    "last_checked_source": "http://www.poolplayers.jp/standings/028/S028121126.pdf",
-    "last_updated": "2026年12月16日 16:24 JST",
-    "source_pdf": "http://www.poolplayers.jp/standings/028/S028121126.pdf",
+    "last_checked": "2026年12月16日 16:42 JST",
+    "last_checked_source": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
+    "last_updated": "2026年12月16日 16:42 JST",
+    "source_pdf": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
     "individuals": [
         {
             "team_name": "Hineri Yoseisan",
@@ -1105,7 +1105,7 @@
                     "player_name": "Tomiki, Rimo",
                     "player_number": "16769",
                     "gender": "-",
-                    "sl": 3
+                    "sl": 2
                 }
             ]
         },
@@ -1117,7 +1117,7 @@
                     "player_name": "Saka, Yoshine",
                     "player_number": "16230",
                     "gender": "-",
-                    "sl": 4
+                    "sl": 5
                 },
                 {
                     "player_name": "Iwano, Atsushi",
@@ -1704,7 +1704,7 @@
             ]
         }
     ],
-    "roster_pdf": "http://www.poolplayers.jp/standings/028/R028121126.pdf",
+    "roster_pdf": "http://www.poolplayers.jp/standings/028/R028121626.pdf",
     "schedule": [
         {
             "team_id": "1",
