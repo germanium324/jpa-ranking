@@ -1,7 +1,7 @@
 {
-    "last_checked": "2026年12月18日 20:07 JST",
+    "last_checked": "2026年12月19日 00:05 JST",
     "last_checked_source": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
-    "last_updated": "2026年12月18日 20:07 JST",
+    "last_updated": "2026年12月19日 00:05 JST",
     "source_pdf": "http://www.poolplayers.jp/standings/028/S028121626.pdf",
     "individuals": [
         {
@@ -972,14 +972,6 @@
             "old_date": "2026/09/23",
             "new_sl": "2",
             "new_date": "2026/12/16"
-        },
-        {
-            "player_name": "Kato Yusei",
-            "member_number": "17401",
-            "old_sl": "4",
-            "old_date": "2026/06/12",
-            "new_sl": "5",
-            "new_date": "2026/12/11"
         }
     ],
     "ranking": [
